@@ -1,0 +1,11 @@
+{
+  "full_name": "example-lab/safe-runner",
+  "html_url": "https://github.com/example-lab/safe-runner",
+  "stargazers_count": 1600,
+  "forks_count": 44,
+  "open_issues_count": 1,
+  "created_at": "2026-11-01T00:00:00Z",
+  "pushed_at": "2026-12-12T13:00:00Z",
+  "language": "Shell",
+  "description": "Allowlisted subprocess runner for read-only reporting."
+}

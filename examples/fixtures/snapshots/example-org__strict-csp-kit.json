@@ -1,0 +1,11 @@
+{
+  "full_name": "example-org/strict-csp-kit",
+  "html_url": "https://github.com/example-org/strict-csp-kit",
+  "stargazers_count": 4200,
+  "forks_count": 150,
+  "open_issues_count": 7,
+  "created_at": "2026-06-15T00:00:00Z",
+  "pushed_at": "2026-12-17T16:00:00Z",
+  "language": "TypeScript",
+  "description": "Static-site CSP header checker with an exception ledger."
+}

@@ -1,0 +1,11 @@
+{
+  "full_name": "example-lab/term-bench",
+  "html_url": "https://github.com/example-lab/term-bench",
+  "stargazers_count": 5100,
+  "forks_count": 190,
+  "open_issues_count": 9,
+  "created_at": "2026-09-01T00:00:00Z",
+  "pushed_at": "2026-12-19T08:00:00Z",
+  "language": "Python",
+  "description": "Synthetic terminology benchmark harness for mixed-language text."
+}

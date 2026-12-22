@@ -1,0 +1,11 @@
+{
+  "full_name": "example-lab/cpp-trace",
+  "html_url": "https://github.com/example-lab/cpp-trace",
+  "stargazers_count": 540,
+  "forks_count": 12,
+  "open_issues_count": 0,
+  "created_at": "2026-11-11T00:00:00Z",
+  "pushed_at": "2026-12-08T12:00:00Z",
+  "language": "C++",
+  "description": "Lightweight trace formatter for C++ samples."
+}

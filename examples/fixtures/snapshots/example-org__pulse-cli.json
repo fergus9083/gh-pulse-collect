@@ -1,0 +1,11 @@
+{
+  "full_name": "example-org/pulse-cli",
+  "html_url": "https://github.com/example-org/pulse-cli",
+  "stargazers_count": 9800,
+  "forks_count": 410,
+  "open_issues_count": 18,
+  "created_at": "2026-08-12T00:00:00Z",
+  "pushed_at": "2026-12-20T12:00:00Z",
+  "language": "Python",
+  "description": "Deterministic CLI for incremental GitHub pulse reports."
+}

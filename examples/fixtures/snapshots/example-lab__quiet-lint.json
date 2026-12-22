@@ -1,0 +1,11 @@
+{
+  "full_name": "example-lab/quiet-lint",
+  "html_url": "https://github.com/example-lab/quiet-lint",
+  "stargazers_count": 980,
+  "forks_count": 27,
+  "open_issues_count": 2,
+  "created_at": "2026-10-18T00:00:00Z",
+  "pushed_at": "2026-12-11T09:00:00Z",
+  "language": "Go",
+  "description": "Zero-dependency AST linter for small Go tools."
+}

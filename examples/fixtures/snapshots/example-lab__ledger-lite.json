@@ -1,0 +1,11 @@
+{
+  "full_name": "example-lab/ledger-lite",
+  "html_url": "https://github.com/example-lab/ledger-lite",
+  "stargazers_count": 3300,
+  "forks_count": 120,
+  "open_issues_count": 5,
+  "created_at": "2026-10-02T00:00:00Z",
+  "pushed_at": "2026-12-21T10:00:00Z",
+  "language": "Rust",
+  "description": "Append-only dedup ledger with atomic state files."
+}

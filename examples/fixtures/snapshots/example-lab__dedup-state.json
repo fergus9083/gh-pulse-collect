@@ -1,0 +1,11 @@
+{
+  "full_name": "example-lab/dedup-state",
+  "html_url": "https://github.com/example-lab/dedup-state",
+  "stargazers_count": 2400,
+  "forks_count": 84,
+  "open_issues_count": 3,
+  "created_at": "2026-09-14T00:00:00Z",
+  "pushed_at": "2026-12-15T14:00:00Z",
+  "language": "Rust",
+  "description": "Case-insensitive incremental state store."
+}

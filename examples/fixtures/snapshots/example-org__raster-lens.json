@@ -1,0 +1,11 @@
+{
+  "full_name": "example-org/raster-lens",
+  "html_url": "https://github.com/example-org/raster-lens",
+  "stargazers_count": 7200,
+  "forks_count": 260,
+  "open_issues_count": 12,
+  "created_at": "2026-07-03T00:00:00Z",
+  "pushed_at": "2026-12-18T09:30:00Z",
+  "language": "TypeScript",
+  "description": "Inspect raster visual layers without runtime injection."
+}

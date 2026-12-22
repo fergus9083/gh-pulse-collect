@@ -1,0 +1,11 @@
+{
+  "full_name": "example-org/notes-index",
+  "html_url": "https://github.com/example-org/notes-index",
+  "stargazers_count": 2800,
+  "forks_count": 98,
+  "open_issues_count": 4,
+  "created_at": "2026-05-20T00:00:00Z",
+  "pushed_at": "2026-12-16T11:00:00Z",
+  "language": "Python",
+  "description": "Offline-first note indexer with sanitized excerpts."
+}
