@@ -1,28 +1,10 @@
 ---
 name: Feature request
-about: Propose a change to collection, dedup, enrichment or reporting
+about: Suggest a change to collection, dedup or reporting
 title: "[Feature] "
 labels: enhancement
-assignees: ""
 ---
 
-### Real problem
+What workflow problem are you hitting, and how would the new behavior help?
 
-What recurring workflow problem does this solve? Why is the current behavior insufficient?
-
-### Proposed behavior
-
-Describe the CLI/API change and how it preserves the deterministic ranking and dedup contract.
-
-### Offline testability
-
-How can this be verified with synthetic fixtures and `unittest` only?
-
-### Privacy and scope
-
-- Does it require credentials, private repos or non-public endpoints? (Expected: no)
-- Does it introduce external dependencies or binaries? (Expected: no)
-
-### Alternatives considered
-
-What did you try instead, and why was it not enough?
+If it changes the CLI or the ranking/dedup rules, say how you'd test it offline with the local fixtures. Also note whether it needs any credentials or new dependencies (ideally neither).

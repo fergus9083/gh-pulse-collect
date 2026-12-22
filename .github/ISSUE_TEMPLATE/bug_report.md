@@ -1,31 +1,14 @@
 ---
 name: Bug report
-about: Report a reproducible parsing, ranking, state or CLI problem
+about: Something broke while parsing, ranking, deduplicating or running the CLI
 title: "[Bug] "
 labels: bug
-assignees: ""
 ---
 
-### Problem
+What happened, and what did you expect?
 
-What happened, and what did you expect instead?
+Python version / OS:
+Command:
+Mode (`demo`, `collect --offline`, `collect --source http`):
 
-### Environment
-
-- Python version:
-- OS:
-- Command used (redact any local paths):
-- Mode: `demo` / `collect --offline` / `collect --source http`
-
-### Minimal reproduction
-
-Prefer a synthetic trending HTML fragment or fixture snippet. **Do not attach real private data, tokens, host paths or internal IPs.**
-
-### Redacted output
-
-Paste only the error JSON / summary; redact anything environment-specific.
-
-### Checklist
-
-- [ ] Verified with `PYTHONPATH=src python3 -m gh_pulse demo --summary`
-- [ ] No secrets, real personal data or internal paths included
+If you can, include a small made-up HTML snippet or fixture to reproduce it, plus the error output with any local paths removed. Please don't paste real private data or credentials.

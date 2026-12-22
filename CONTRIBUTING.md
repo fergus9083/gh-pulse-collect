@@ -1,15 +1,8 @@
 # Contributing
 
-Thanks for helping improve `gh-pulse-collect`. This project is small and deliberately dependency-free.
+Patches and bug reports are welcome. Runtime code stays on the Python 3.9+ standard library.
 
-## Ground rules
-
-- Keep runtime code standard-library only and compatible with Python 3.9+.
-- Never add real repository data, personal paths, credentials, tokens, internal IPs or private hostnames to code, tests or fixtures. All fixtures must be synthetic (`example-org/*`, `example-lab/*`).
-- Keep network access read-only and limited to public GitHub Trending; no stars, follows, comments, issues or other write actions.
-- Do not fabricate popularity metrics or claim the tool produces subjective judgments.
-
-## Local workflow
+Before opening a PR, run:
 
 ```sh
 python3 -m compileall -q src tests scripts
@@ -18,14 +11,6 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
 PYTHONPATH=src python3 -m gh_pulse demo --summary
 ```
 
-All four must pass before opening a pull request. CI runs the same commands; no third-party packages are needed.
+GitHub Trending HTML changes now and then. If you touch `src/gh_pulse/parser.py`, add a small fake HTML sample in `tests/` for the new markup and for the skip/error case, so tests don't need live HTTP.
 
-## Adding a fixture or changing the parser
-
-GitHub Trending HTML is not a stable API. If you update selectors in `src/gh_pulse/parser.py`, add a matching synthetic HTML sample in `tests/` that demonstrates both the new markup and the failure/skip behavior. Prefer `FixtureFetcher` over live HTTP in tests.
-
-## Proposals and patches
-
-- For bugs, use the bug report template and include Python version, command, redacted output and a minimal synthetic reproducer.
-- For behavior changes, open an issue first so the ranking/dedup contract stays stable.
-- Pull requests should describe the real problem solved, list the verification commands and results, and fill in the PR template's privacy checklist.
+For a bug report, include your Python version, the command you ran, and trimmed output with local paths removed. For behavior changes, open an issue first so we can agree on the ranking and dedup rules. Please don't add real repo data, credentials, personal paths or internal IPs to code, tests or fixtures — use made-up names like `example-org/*` in examples.
