@@ -12,7 +12,7 @@ venv/
 .env
 .env.*
 !.env.example
-state/
+/state/
 report*.json
 report*.md
 *.log
